@@ -6,6 +6,8 @@ Zákon je kompetenčným predpisom: neurčuje výšku ani hmotnoprávne podmienk
 
 Konsolidované znenie účinné od **1. 7. 2016**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2007/543/20160701.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2007/543/ZZ_2007_543_20160701.pdf)). Ku dňu spracovania (19. 12. 2026) ide o účinné znenie; budúce znenie nie je na Slov-Lexe evidované.
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 280/2017 Z. z. Komentár vykladá poslednú evidovanú časovú verziu a zachytáva predchádzajúci právny stav.
+
 ## Obsah
 
 Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Podrobný popis metódy a systematiky zákona je v [00-uvod.md](00-uvod.md).

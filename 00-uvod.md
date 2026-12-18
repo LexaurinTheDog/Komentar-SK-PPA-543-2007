@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 543/2007 Z. z. o pôsobnosti orgánov štátnej správy pri poskytovaní podpory v pôdohospodárstve a rozvoji vidieka
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 280/2017 Z. z. Komentár vykladá poslednú evidovanú časovú verziu a zachytáva predchádzajúci právny stav.
+
 > **Téma komentára:** Zákon č. 543/2007 Z. z. je **kompetenčným predpisom** slovenského pôdohospodárskeho práva. Hmotnoprávne podmienky podpôr obsahujú predovšetkým priamo uplatniteľné nariadenia Európskej únie a vykonávacie predpisy; tento zákon určuje, kto o podpore rozhoduje, kto ju vypláca a kontroluje, ako sa financujú trhové opatrenia a aké procesné pravidlá platia v hromadných konaniach o plošných platbách. Centrálnou postavou je Pôdohospodárska platobná agentúra ako akreditovaný orgán štátnej správy, nad ktorou stojí Ministerstvo pôdohospodárstva a rozvoja vidieka Slovenskej republiky ako riadiaci, príslušný a odvolací orgán.
 
 ## O tomto komentári
